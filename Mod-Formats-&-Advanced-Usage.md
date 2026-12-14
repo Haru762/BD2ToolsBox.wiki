@@ -2,8 +2,8 @@
 
 ## Supported Folders & Archives
 
-* **Direct Formats**: Plain extracted folders as well as `.zip`, `.rar` (including RAR5), and `.7z` archives; nested subfolders are scanned recursively.
-* **Password-Protected Archives**: Encrypted archives cannot be unpacked automatically — extract them manually before placing them into your mod folder.
+* **Direct Formats**: Plain extracted folders and standard `.zip` archives; nested subfolders are scanned recursively.
+* **Extract Before Adding**: `.rar`, `.7z`, split archives, password-protected archives, or collection packs containing nested sub-archives must be extracted into folders first (do not simply rename `.rar` / `.7z` extensions to `.zip`).
 * **Dedicated Folder Tip**: Create a dedicated directory (e.g. `BD2_Mods`) rather than adding your entire `Download` root. The app automatically places a `.nomedia` marker inside dedicated mod folders to keep textures out of your photo gallery.
 * **Special Rule Packages**: Alongside standard `.skel`/`.json` + `.atlas` + `.png` assets, pre-converted `__data` bundles and `.modfile` rule packages (including `EventPackGUI` event wallpapers) are also supported.
 
